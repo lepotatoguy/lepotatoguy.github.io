@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap"
       rel="stylesheet"
     />
     <link
@@ -44,7 +44,7 @@
 
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/site.css?v=r2a1" />
+    <link rel="stylesheet" href="css/site.css?v=r3hero" />
 </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -77,288 +77,64 @@
     </header>
 
     <main class="container" id="main-content">
-      <!-- ABOUT -->
-      <section id="about" class="intro">
-        <div class="intro-header">
-          <img class="intro-photo" src="images/profile.jpg" alt="Photo of Joyanta J. Mondal" width="960" height="960" fetchpriority="high" />
-          <div class="intro-identity">
-            <h1 class="intro-name">Joyanta J. Mondal / <span lang="bn">জয়ন্ত মন্ডল</span></h1>
-            <div class="intro-meta">
-              <span>he / him</span><span>Dallas, TX, USA</span>
+      <!-- ABOUT + NEWS -->
+      <section id="about" class="hero">
+        <div class="hero-main">
+          <div class="hero-id">
+            <img class="hero-photo" src="images/profile.jpg" alt="Photo of Joyanta J. Mondal" width="960" height="960" fetchpriority="high" />
+            <div>
+              <h1 class="hero-name">Joyanta J. Mondal <span class="hero-name-bn" lang="bn">জয়ন্ত মন্ডল</span></h1>
+              <p class="hero-role">Researcher in Efficient &amp; Trustworthy AI</p>
+              <p class="hero-sub">M.S. Computer Science &middot; University of Delaware</p>
+              <div class="intro-meta"><span>he / him</span><span>Dallas, TX, USA</span></div>
+              <div class="intro-email">
+                mjoyanta (dot) cs [at] gmail (dot) com
+                <a href="https://en.wikipedia.org/wiki/Address_munging" target="_blank" rel="noopener">[why?]</a>
+              </div>
             </div>
+          </div>
 
-            <div class="intro-email">
-              mjoyanta (dot) cs [at] gmail (dot) com
-              <a href="https://en.wikipedia.org/wiki/Address_munging" target="_blank" rel="noopener">[why?]</a>
-            </div>
+          <nav class="intro-links" aria-label="Profiles">
+            <a href="https://scholar.google.com/citations?user=lIwU1F0AAAAJ" target="_blank" rel="noopener"><i class="fa fa-graduation-cap" aria-hidden="true"></i>Scholar</a>
+            <a href="https://github.com/lepotatoguy" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i>GitHub</a>
+            <a href="https://twitter.com/LePotatoGuy_" target="_blank" rel="noopener"><i class="fa fa-twitter" aria-hidden="true"></i>Twitter</a>
+            <a href="https://stackoverflow.com/users/9848043/joyanta-j-mondal" target="_blank" rel="noopener"><i class="fa fa-stack-overflow" aria-hidden="true"></i>Stack Overflow</a>
+            <a href="https://www.youtube.com/channel/UCNGjN-H1BXslH31wbSnypLQ" target="_blank" rel="noopener"><i class="fa fa-youtube-play" aria-hidden="true"></i>YouTube</a>
+          </nav>
+
+          <div class="hero-bio">
+            <p>I study <strong>efficient and trustworthy AI</strong>. My research looks at how <strong>language models</strong> can be adapted and compressed with limited computation, and how to evaluate whether their predictions are reliable, through <strong>parameter-efficient fine-tuning</strong>, <strong>model pruning</strong>, and <strong>uncertainty estimation</strong>. I am particularly interested in the tradeoffs between efficiency and prediction quality.</p>
+            <p>I also work on <strong>reinforcement learning</strong> for decision-making under uncertainty, and on <strong>computer vision and medical imaging</strong> with models that run on limited compute. My work has appeared in <strong>Scientific Reports</strong>, <strong>Engineering Applications of Artificial Intelligence</strong>, <strong>AAAI</strong>, and <strong>EACL</strong>.</p>
+            <hr class="hero-rule" />
+            <p><strong>I am actively seeking PhD opportunities and research or engineering roles in AI and machine learning.</strong></p>
           </div>
         </div>
 
-          <div class="about-text">
-            <p>
-              I’m a researcher from Dhaka, Bangladesh, with an
-              <strong>M.S. in Computer Science</strong> from the
-              University of Delaware.
-            </p>
-            <p>
-              My research focuses on efficient and trustworthy AI. I study how
-              language models can be adapted and compressed with limited
-              computation, and how to evaluate whether their predictions are
-              reliable. This includes parameter-efficient fine-tuning, model
-              pruning, and uncertainty estimation. I’m particularly interested in
-              understanding the tradeoffs between efficiency and prediction
-              quality. I’m also interested in reinforcement learning and how
-              learning systems can use feedback to make decisions under
-              uncertainty. I also work on computer vision and medical imaging,
-              with a focus on models that can run with limited computing
-              resources.
-            </p>
-            <p>
-              My works have been published in premium conferences and journals,
-              including, <em>Scientific Reports</em>,
-              <em>Engineering Applications of Artificial Intelligence</em>, AAAI, EACL.
-            </p>
-            <p>
-              Outside research, I’m an avid gamer known as <em>LePotatoGuy</em>,
-              a traveller, anime and comic enthusiast, cyclist, and a chess player
-              rated around 400, which means I lose often and confidently. I’ve
-              visited nearly half the U.S. states, and my
-              <a href="https://en.wikipedia.org/wiki/Erd%C5%91s_number" target="_blank" rel="noopener">Erdős number</a> is 4.
-              You can find more about me <a href="outside.html">outside work</a>.
-            </p>
-
-
-          </div>
-          <div class="intro-links">
-            <a class="chip" href="https://scholar.google.com/citations?user=lIwU1F0AAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Scholar</a>
-            <!-- <a class="chip" href="https://www.researchgate.net/profile/Joyanta-Mondal" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a> -->
-            <a class="chip" href="https://github.com/lepotatoguy" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i>GitHub</a>
-            <a class="chip" href="https://twitter.com/LePotatoGuy_" target="_blank" rel="noopener"><i class="fa fa-twitter" aria-hidden="true"></i>Twitter</a>
-            <a class="chip" href="https://stackoverflow.com/users/9848043/joyanta-j-mondal" target="_blank" rel="noopener"><i class="fa fa-stack-overflow" aria-hidden="true"></i>Stack Overflow</a>
-            <a class="chip" href="https://www.youtube.com/channel/UCNGjN-H1BXslH31wbSnypLQ" target="_blank" rel="noopener"><i class="fa fa-youtube" aria-hidden="true"></i>YouTube</a>
-          </div>
-      </section>
-
-      <aside class="opportunity-note" aria-label="PhD and job opportunities">
-        <p><strong>I am actively seeking PhD opportunities and research or engineering roles in AI and machine learning.</strong></p>
-      </aside>
-
-      <!--
-      <section id="research-interest" aria-labelledby="research-interest-title">
-        <div class="section-head"><h2 id="research-interest-title" class="section-title">Research Interest</h2></div>
-        <div class="about-text">
-            <p>
-              My earlier research focused on developing
-              <strong>lightweight and deployable machine learning systems</strong>,
-              particularly <strong>computer vision under resource constraints</strong>
-              for <strong>medical imaging</strong> and environmental sensing.
-              My current interests are <strong>efficient language model systems</strong>,
-              <strong>trustworthy AI</strong>, <strong>reinforcement learning and
-              sequential decision-making</strong>, and
-              <strong>graph representation learning</strong>. Across these areas,
-              I ask how learning systems can use limited data and computation well,
-              and what evidence supports their decisions. I also continue my work
-              in medical imaging.
-            </p>
-            <div class="about-interests">
-              <span class="chip tag">Efficient Language Model Systems</span>
-              -->
-<!-- <span class="chip tag">Efficient Architectures</span> -->
-<!--
-              <span class="chip tag">Deep Learning</span>
-              <span class="chip tag">Computer Vision</span>
-              <span class="chip tag">Medical Imaging</span>
-              <span class="chip tag">Cloud Computing</span>
-              <span class="chip tag">AI for Social Good</span>
-              <span class="chip tag">Reinforcement Learning</span>
-              <span class="chip tag">Trustworthy AI</span>
-              <span class="chip tag">Graph Representation Learning</span>
-            </div>
-        </div>
-      </section>
-      -->
-
-        <!-- NEWS -->
-        <section id="news">
-          <div class="section-head"><h2 class="section-title">News</h2></div>
-
-          <ul class="news-list">
-            <li class="news-item">
-              <span class="news-date">Nov 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-paper">Paper</span><a href="https://arxiv.org/abs/2606.27917" target="_blank" rel="noreferrer">GraphDR-LinUCB</a> accepted to the <b>Main Technical Track of AAAI 2027 (Core A*; 13.2% acceptance rate)</b>. </span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Nov 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-paper">Paper</span><a href="https://arxiv.org/abs/2608.23849" target="_blank" rel="noreferrer">FlowNeg</a> accepted to the <b>Main Conference of EACL 2027 (Core A; 13.5% acceptance rate)</b>. </span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Nov 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-review">Review</span>Invited as
-                reviewer at
-                <a href="https://icml.cc/" target="_blank" rel="noopener">ICML 2027</a
-                >.</span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Oct 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-review">Review</span>Invited as
-                reviewer at
-                <a href="https://aclrollingreview.org/" target="_blank" rel="noopener">ACL Rolling Review</a
-                > (Oct 2026).</span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Aug 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-paper">Paper</span>Review Paper on Weakly Supervised 3D Pose Estimation published at <b>Intelligent Systems with Applications</b></span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Aug 2026</span>
-              <span class="news-text"
-                ><span class="badge badge-award">Award</span>Awarded Quality
-                Journal Publication Award from BRAC University.</span
-              >
-            </li>
-            <li class="news-item">
-              <span class="news-date">Dec 2025</span>
-              <span class="news-text"
-                ><span class="badge badge-edu">Degree</span>Completed M.S. in
-                Computer Science from the University of Delaware!
-                <img
-                  src="images/hengineer.png"
-                  alt="Hengineer logo"
-                  class="news-logo"
-                width="101"
-                height="96"
-                loading="lazy"
-                decoding="async"
-              /></span>
-            </li>
+        <aside id="news" class="hero-news" aria-labelledby="news-title">
+          <h2 id="news-title">News</h2>
+          <ul>
+            <li><time datetime="2026-11">2026.11</time><p><a href="https://arxiv.org/abs/2606.27917" target="_blank" rel="noreferrer">GraphDR-LinUCB</a> accepted to the Main Technical Track of <strong>AAAI 2027</strong> (Core A*; 13.2% acceptance rate)!</p></li>
+            <li><time datetime="2026-11">2026.11</time><p><a href="https://arxiv.org/abs/2608.23849" target="_blank" rel="noreferrer">FlowNeg</a> accepted to the Main Conference of <strong>EACL 2027</strong> (Core A; 13.5% acceptance rate)!</p></li>
+            <li><time datetime="2026-11">2026.11</time><p>Invited as reviewer at <a href="https://icml.cc/" target="_blank" rel="noopener"><strong>ICML 2027</strong></a>.</p></li>
+            <li><time datetime="2026-10">2026.10</time><p>Invited as reviewer at <a href="https://aclrollingreview.org/" target="_blank" rel="noopener"><strong>ACL Rolling Review</strong></a> (Oct 2026).</p></li>
+            <li><time datetime="2026-08">2026.08</time><p>Review paper on weakly supervised 3D pose estimation published in <strong>Intelligent Systems with Applications</strong>.</p></li>
+            <li><time datetime="2026-08">2026.08</time><p>Received the Quality Journal Publication Award from <strong>BRAC University</strong>.</p></li>
+            <li><time datetime="2025-12">2025.12</time><p>Completed M.S. in Computer Science at the <strong>University of Delaware</strong>!</p></li>
+            <li><time datetime="2025-11">2025.11</time><p>Invited as reviewer at <a href="https://peerj.com/" target="_blank" rel="noopener"><strong>PeerJ</strong></a>.</p></li>
+            <li><time datetime="2025-08">2025.08</time><p>Op-Ed in <strong>The Daily Star</strong> on responsible AI use in education. <a href="https://www.thedailystar.net/opinion/views/news/students-need-be-taught-responsible-use-ai-3971496" target="_blank" rel="noopener">[Link]</a></p></li>
+            <li><time datetime="2025-07">2025.07</time><p>BAMPolyp (Mamba-based polyp segmentation) accepted at <strong>CVAMD @ ICCV 2025</strong>.</p></li>
+            <li><time datetime="2025-05">2025.05</time><p>Copyright-aware image generation model accepted at the <strong>IFIP Summer School on Privacy and Identity Management</strong>.</p></li>
+            <li><time datetime="2025-05">2025.05</time><p>Received the Quality Journal Publication Award from <strong>BRAC University</strong>.</p></li>
+            <li><time datetime="2025-04">2025.04</time><p>GCN+Transformer model for CB2 receptor ligand activity prediction accepted at <strong>IJCNN</strong>. <a href="https://ieeexplore.ieee.org/document/11227988" target="_blank" rel="noopener">[Link]</a></p></li>
+            <li><time datetime="2025-03">2025.03</time><p>Invited as reviewer at <strong>NeurIPS 2025</strong>.</p></li>
+            <li><time datetime="2025-01">2025.01</time><p>Adversarial attacks paper (ET DeepFool) accepted at <strong>Scientific Reports</strong>.</p></li>
+            <li><time datetime="2024-12">2024.12</time><p>Selected for the NSF-funded <a href="https://sites.udel.edu/midas-nrt/" target="_blank" rel="noopener"><strong>NRT-MIDAS</strong></a> fellowship program.</p></li>
+            <li><time datetime="2024-10">2024.10</time><p>Involution Fused ConvNet for ASD eye-tracking classification accepted at <strong>EAAI</strong>.</p></li>
+            <li><time datetime="2024-08">2024.08</time><p>Started graduate studies at the <strong>University of Delaware</strong>.</p></li>
+            <li><time datetime="2023-02">2023.02</time><p>Op-Ed in <strong>The Daily Star</strong> on ChatGPT in education. <a href="https://www.thedailystar.net/opinion/views/news/why-im-not-concerned-about-students-using-chatgpt-3246421" target="_blank" rel="noopener">[Link]</a></p></li>
           </ul>
-          <details class="news-archive">
-            <summary>Older news</summary>
-            <ul class="news-list">
-              <li class="news-item">
-                <span class="news-date">Nov 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-review">Review</span>Invited as
-                  reviewer at
-                  <a href="https://peerj.com/" target="_blank" rel="noopener">PeerJ Journal</a
-                  >.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Aug 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Op-Ed</span>Op-Ed published in
-                  The Daily Star on responsible AI use in education.
-                  <a
-                    href="https://www.thedailystar.net/opinion/views/news/students-need-be-taught-responsible-use-ai-3971496"
-                    target="_blank" rel="noopener"
-                    >[Link]</a
-                  ></span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Jul 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Paper</span>BAMPolyp
-                  (Mamba-based polyp segmentation) accepted at
-                  <b>CVAMD @ ICCV 2025</b>.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">May 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Paper</span>Two-step
-                  copyright-aware image generation model accepted at
-                  <b>IFIP Summer School on Privacy and Identity Management</b
-                  >.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">May 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-award">Award</span>Awarded Quality
-                  Journal Publication Award from BRAC University.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Apr 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Paper</span>GCN+Transformer
-                  model for CB2 receptor ligand activity prediction accepted at
-                  <b>IJCNN</b>.
-                  <a
-                    href="https://ieeexplore.ieee.org/document/11227988"
-                    target="_blank" rel="noopener"
-                    >[Link]</a
-                  ></span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Mar 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-review">Review</span>Invited as
-                  reviewer at <b>NeurIPS 2025</b>.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Jan 2025</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Paper</span>Adversarial attacks
-                  paper (ET DeepFool) accepted at
-                  <b>Scientific Reports</b>.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Dec 2024</span>
-                <span class="news-text"
-                  ><span class="badge badge-award">Fellowship</span>Selected for
-                  NSF-funded
-                  <a href="https://sites.udel.edu/midas-nrt/" target="_blank" rel="noopener"
-                    >NRT-MIDAS</a
-                  >
-                  fellowship program.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Oct 2024</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Paper</span>Involution Fused
-                  ConvNet for ASD eye-tracking classification accepted at
-                  <b>EAAI</b>.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Aug 2024</span>
-                <span class="news-text"
-                  ><span class="badge badge-edu">Enrollment</span>Started graduate
-                  studies at the University of Delaware.</span
-                >
-              </li>
-              <li class="news-item">
-                <span class="news-date">Feb 2023</span>
-                <span class="news-text"
-                  ><span class="badge badge-paper">Op-Ed</span>Op-Ed published in
-                  The Daily Star on ChatGPT in education.
-                  <a
-                    href="https://www.thedailystar.net/opinion/views/news/why-im-not-concerned-about-students-using-chatgpt-3246421"
-                    target="_blank" rel="noopener"
-                    >[Link]</a
-                  ></span
-                >
-              </li>
-            </ul>
-          </details>
-        </section>
+        </aside>
+      </section>
 
         <!-- PUBLICATIONS -->
         <section id="publications">
