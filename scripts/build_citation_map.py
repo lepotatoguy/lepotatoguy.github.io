@@ -103,7 +103,7 @@ def collect_rows() -> list:
                     rows.append((safe(author), safe(w.get("title")), safe(cited_title), safe(label),
                                  g["latitude"], g["longitude"], "", g.get("city") or "",
                                  g.get("region") or "", g.get("country") or ""))
-    return rows
+    return sorted(rows)  # stable order, so the CSV only changes when the data does
 
 
 def cluster_markers(fmap: folium.Map) -> None:

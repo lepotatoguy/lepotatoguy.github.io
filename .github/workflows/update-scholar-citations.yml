@@ -26,14 +26,26 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python scripts/update_scholar_citations.py --soft-fail
 
+      - name: Refresh citation map
+        continue-on-error: true
+        run: |
+          pip install --quiet citation-map
+          python scripts/build_citation_map.py
+
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data/scholar_citations.json; then
+          files=""
+          git diff --quiet -- data/scholar_citations.json || files="data/scholar_citations.json"
+          # The map HTML gets new element IDs on every build, so only ship it when its data changed.
+          if ! git diff --quiet -- data/citation-info.csv; then
+            files="$files data/citation-info.csv files/citation-map.html"
+          fi
+          if [ -z "$files" ]; then
             echo "No citation change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/scholar_citations.json
-          git commit -m "chore: update Scholar citation data"
+          git add $files
+          git commit -m "chore: update Scholar citation data and citation map"
           git push
