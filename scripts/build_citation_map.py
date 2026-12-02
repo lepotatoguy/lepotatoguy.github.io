@@ -5,7 +5,7 @@ needs manual CAPTCHAs), collect citing-paper institutions from the OpenAlex API,
 write them in CitationMap's CSV format, render with citation_map.create_map
 (Natural Earth background, plain blue pins), then cluster the pins.
 
-Setup:  pip install citation-map
+Setup:  pip install citation-map==6.7
 Run:    python3 scripts/build_citation_map.py   (from the repo root)
 Writes: files/citation-map.html, data/citation-info.csv
 """
