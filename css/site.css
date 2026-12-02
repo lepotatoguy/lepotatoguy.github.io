@@ -456,13 +456,33 @@ section {
 @media (min-width: 821px) {
   .citation-tracker-panel {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1.1fr);
     grid-template-areas:
       "top chart paper"
       "total chart paper"
       "stats chart actions";
-    gap: var(--s-3) var(--s-5);
+    gap: var(--s-2) var(--s-5);
     align-items: start;
+    min-height: 0;
+    padding: var(--s-3) var(--s-4);
+  }
+  .citation-tracker-total > span {
+    font-size: 2rem;
+  }
+  .citation-stat-grid div {
+    padding: var(--s-1) var(--s-2);
+  }
+  .citation-stat-grid strong {
+    font-size: var(--fs-sm);
+  }
+  .citation-stat-grid span {
+    white-space: nowrap;
+  }
+  .citation-top-paper strong {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .citation-tracker-topline { grid-area: top; }
   .citation-tracker-total { grid-area: total; }
@@ -471,7 +491,7 @@ section {
     grid-area: chart;
     align-self: stretch;
     height: auto;
-    min-height: 120px;
+    min-height: 80px;
   }
   .citation-top-paper {
     grid-area: paper;
