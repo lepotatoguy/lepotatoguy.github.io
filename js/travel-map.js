@@ -8,7 +8,7 @@
   const parkLayer = document.getElementById("travel-parks");
   const parkControls = document.getElementById("travel-park-controls");
   const parkToggle = document.getElementById("travel-show-parks");
-  const visitedParks = new Set(["GRSM", "REDW"]);
+  const visitedParks = new Set(["GRSM", "HOSP", "REDW"]);
   let parks = [];
   let parkViews = [];
   const status = document.getElementById("travel-selection");
