@@ -4,12 +4,12 @@
     "scholar_url": "https://scholar.google.com/citations?user=lIwU1F0AAAAJ&hl=en"
   },
   "summary": {
-    "total_citations": 163,
+    "total_citations": 167,
     "h_index": 9,
-    "i10_index": 7,
+    "i10_index": 8,
     "paper_count": 33,
-    "updated": "2026-12-04",
-    "updated_at_utc": "2026-12-04T19:13:16+00:00",
+    "updated": "2026-12-05",
+    "updated_at_utc": "2026-12-05T18:49:12+00:00",
     "source": "serpapi"
   },
   "yearly": [
@@ -31,7 +31,7 @@
     },
     {
       "year": 2026,
-      "citations": 52
+      "citations": 56
     }
   ],
   "history": [
@@ -258,6 +258,10 @@
     {
       "date": "2026-12-04",
       "total_citations": 163
+    },
+    {
+      "date": "2026-12-05",
+      "total_citations": 167
     }
   ],
   "top_papers": [
@@ -265,7 +269,7 @@
       "title": "Uncovering local aggregated air quality index with smartphone captured images leveraging efficient deep convolutional neural network",
       "year": "2024",
       "venue": "Scientific Reports 14 (1), 1627, 2024",
-      "citations": 26,
+      "citations": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lIwU1F0AAAAJ&pagesize=100&citation_for_view=lIwU1F0AAAAJ:IjCSPb-OGe4C"
     },
     {
