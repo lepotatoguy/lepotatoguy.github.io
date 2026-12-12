@@ -358,19 +358,63 @@
     };
   }
 
+  // Loading splash: a small centered card with a spinner, the current step and a progress bar.
+  function showSplash() {
+    const overlay = document.createElement("div");
+    overlay.className = "cv-splash";
+    overlay.setAttribute("role", "status");
+    overlay.setAttribute("aria-live", "polite");
+    overlay.innerHTML =
+      '<div class="cv-splash-card">' +
+      '<div class="cv-splash-spinner" aria-hidden="true"></div>' +
+      '<p class="cv-splash-title">Preparing your CV</p>' +
+      '<p class="cv-splash-step"></p>' +
+      '<div class="cv-splash-bar" aria-hidden="true"><span></span></div>' +
+      "</div>";
+    document.body.appendChild(overlay);
+    requestAnimationFrame(() => overlay.classList.add("is-visible"));
+    const title = overlay.querySelector(".cv-splash-title");
+    const step = overlay.querySelector(".cv-splash-step");
+    const bar = overlay.querySelector(".cv-splash-bar span");
+    const shownAt = Date.now();
+    return {
+      step(text, percent) {
+        step.textContent = text;
+        bar.style.width = percent + "%";
+      },
+      async done() {
+        overlay.classList.add("is-done");
+        title.textContent = "Your CV is ready";
+        this.step("Download started", 100);
+        await new Promise(r => setTimeout(r, Math.max(900, 1200 - (Date.now() - shownAt))));
+      },
+      close() {
+        overlay.classList.remove("is-visible");
+        setTimeout(() => overlay.remove(), 250);
+      },
+    };
+  }
+
   async function downloadCv(button) {
     button.disabled = true;
     button.setAttribute("aria-busy", "true");
+    const splash = showSplash();
+    splash.step("Loading the PDF engine", 15);
     try {
       const extrasPromise = fetch(EXTRAS_SRC, { cache: "no-cache" }).then(r => {
         if (!r.ok) throw new Error("Could not load " + EXTRAS_SRC);
         return r.json();
       });
+      const pdfmakePromise = loadPdfmake().then(lib => {
+        splash.step("Collecting publications and experience", 45);
+        return lib;
+      });
       const [pdfMake, extras, updated] = await Promise.all([
-        loadPdfmake(),
+        pdfmakePromise,
         extrasPromise,
         extrasPromise.then(x => lastUpdated(x.repo)),
       ]);
+      splash.step("Typesetting the PDF", 75);
       pdfMake.fonts = {
         Pagella: {
           normal: abs("fonts/pagella/texgyrepagella-regular.otf"),
@@ -381,10 +425,13 @@
       };
       const name = (extras.fileName || "CV") + ".pdf";
       await new Promise(resolve => pdfMake.createPdf(buildDoc(extras, updated)).download(name, resolve));
+      await splash.done();
     } catch (error) {
       console.error(error);
+      splash.close();
       alert("Sorry, the CV could not be generated. Please try again.");
     } finally {
+      splash.close();
       button.disabled = false;
       button.removeAttribute("aria-busy");
     }
