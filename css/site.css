@@ -552,3 +552,58 @@ section {
     grid-template-columns: 1fr;
   }
 }
+
+/* "Open to opportunities" callout in the hero bio */
+.open-callout {
+  margin-top: var(--s-5);
+  padding: var(--s-4) var(--s-4) var(--s-4) calc(var(--s-4) + 2px);
+  background: var(--link-soft);
+  border: 1px solid color-mix(in srgb, var(--link) 25%, transparent);
+  border-left: 3px solid var(--link);
+  border-radius: var(--r-md);
+}
+.hero-bio .open-callout p {
+  margin-top: 0;
+}
+.open-callout-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--link-dark);
+}
+.open-dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  background: #16a34a;
+  border-radius: 50%;
+}
+.open-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: inherit;
+  animation: open-pulse 2s ease-out infinite;
+}
+:root[data-theme="dark"] .open-dot {
+  background: #4ade80;
+}
+@keyframes open-pulse {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.hero-bio .open-callout-text {
+  margin-top: var(--s-2);
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.open-callout-cv {
+  margin-top: var(--s-3);
+  background: var(--page);
+}

@@ -438,7 +438,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const button = document.getElementById("download-cv");
-    if (button) button.addEventListener("click", () => downloadCv(button));
+    document.querySelectorAll("#download-cv, [data-cv-download]").forEach(button =>
+      button.addEventListener("click", () => downloadCv(button))
+    );
   });
 })();
