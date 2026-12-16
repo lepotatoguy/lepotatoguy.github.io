@@ -4,12 +4,12 @@
     "scholar_url": "https://scholar.google.com/citations?user=lIwU1F0AAAAJ&hl=en"
   },
   "summary": {
-    "total_citations": 169,
+    "total_citations": 170,
     "h_index": 9,
     "i10_index": 8,
     "paper_count": 33,
-    "updated": "2026-12-15",
-    "updated_at_utc": "2026-12-15T07:45:03+00:00",
+    "updated": "2026-12-16",
+    "updated_at_utc": "2026-12-16T04:47:02+00:00",
     "source": "serpapi"
   },
   "yearly": [
@@ -27,11 +27,11 @@
     },
     {
       "year": 2025,
-      "citations": 55
+      "citations": 54
     },
     {
       "year": 2026,
-      "citations": 58
+      "citations": 60
     }
   ],
   "history": [
@@ -298,6 +298,10 @@
     {
       "date": "2026-12-15",
       "total_citations": 169
+    },
+    {
+      "date": "2026-12-16",
+      "total_citations": 170
     }
   ],
   "top_papers": [
